@@ -1,0 +1,1 @@
+Place your custom Picovoice Porcupine keyword model named hey_myra.ppn in this folder. Generate it for the phrase 'Hey Myra' in Picovoice Console. This project does not include the proprietary/custom model file.
